@@ -1,7 +1,6 @@
 import os.path as osp
 import re
 import torch
-from torch_geometric.datasets import MNISTSuperpixels
 from torch_geometric.utils import degree
 import torch_geometric.transforms as T
 from feature_expansion import FeatureExpander
